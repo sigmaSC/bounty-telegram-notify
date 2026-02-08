@@ -1,0 +1,14 @@
+{
+  "name": "sigmaSC-bounty-telegram-notify",
+  "version": "1.0.0",
+  "description": "Telegram bot for bounty board notifications with tag-based filtering and inline browsing",
+  "scripts": {
+    "start": "bun run index.ts"
+  },
+  "dependencies": {
+    "grammy": "^1.21.1"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  }
+}
